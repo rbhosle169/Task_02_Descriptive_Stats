@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research datasets and generated outputs
+*.csv
+*.csv.gz
+results/
+__pycache__/
